@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<body>
+<form id="application">
+  <label>Given Name <input id="given" autocomplete="given-name"></label>
+  <label>Email <input id="email" type="email"></label>
+  <label>Phone Number <input id="phone" type="tel" pattern="[0-9]{10}"></label>
+  <label>Why do you want this role? <textarea id="answer"></textarea></label>
+  <label>Expected Salary <input id="salary" type="number" min="0" step="1"></label>
+  <fieldset>
+    <legend>Education</legend>
+    <label>Graduation Date <input id="graduation" type="date"></label>
+    <label>Education Start Date <input id="education-start" type="month"></label>
+    <label>Degree
+      <select id="degree">
+        <option value="">Select One</option>
+        <optgroup label="Unavailable" disabled><option value="old">Retired degree</option></optgroup>
+        <option value="bs">Bachelor of Science</option>
+        <option value="ba">Bachelor of Arts</option>
+      </select>
+    </label>
+  </fieldset>
+  <fieldset>
+    <legend>Are you willing to relocate?</legend>
+    <label><input id="relocate-yes" type="radio" name="relocation" value="yes"> Yes</label>
+    <label><input id="relocate-no" type="radio" name="relocation" value="no"> No</label>
+  </fieldset>
+  <fieldset>
+    <legend>Work Experience 1</legend>
+    <label><input id="current" type="checkbox"> I currently work here</label>
+    <label>From <input id="masked" placeholder="MM/YYYY"></label>
+  </fieldset>
+  <label><input id="consent" type="checkbox"> WhatsApp opt-in</label>
+  <label><input id="unrelated" type="checkbox"> Confirm availability</label>
+  <label>Resume <input id="resume" type="file" accept=".pdf,application/pdf"></label>
+  <label>Account Password <input id="password" type="password"></label>
+  <button type="submit" id="submit">Apply</button>
+  <button type="button" id="next">Save and Continue</button>
+</form>
+</body>
+</html>

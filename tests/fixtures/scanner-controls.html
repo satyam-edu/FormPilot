@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<body>
+<form id="first">
+  <label>Wrapping Label <input id="everything" aria-labelledby="a b" aria-label="ARIA label" placeholder="Placeholder"></label>
+  <label for="everything">Explicit Label</label>
+  <span id="a">An ARIA</span> <span id="b">Reference</span>
+
+  <div><label>Wrapped <input id="wrapped" aria-label="ARIA wins later"></label></div>
+  <div><input id="references" aria-labelledby="b missing a" aria-label="ARIA fallback"></div>
+  <div><input id="direct" aria-label="Direct Label"></div>
+  <div>Adjacent question <input id="adjacent" placeholder="Lower priority"></div>
+  <div><input id="placeholder" placeholder="Placeholder fallback"></div>
+  <div><input id="has-id" name="name_fallback"></div>
+  <div><input id="only-id"></div>
+
+  <input type="hidden" id="hidden-input">
+  <input readonly id="readonly-input">
+  <input disabled id="disabled-input">
+  <input type="password" id="password" value="fake">
+  <input name="applicantSSN" id="tax-input" value="fake">
+  <label>Cardholder <input id="payment-by-label" value="fake"></label>
+  <input id="payment-autocomplete" autocomplete="billing cc-number" value="fake">
+  <div role="combobox" aria-label="Bank account"><input id="payment-wrapper" value="fake"></div>
+  <div hidden><input id="hidden-parent"></div>
+  <div inert><input id="inert-parent"></div>
+  <div aria-hidden="true"><input id="aria-hidden-parent"></div>
+  <div style="display: none"><input id="display-none"></div>
+  <div style="opacity: 0"><input id="transparent"></div>
+  <input id="visibility-hidden" style="visibility: hidden">
+  <details><summary>Extras</summary><input id="closed-details"></details>
+  <div aria-disabled="true"><span role="checkbox" id="aria-disabled"></span></div>
+  <div role="combobox" aria-readonly="true" id="readonly-custom"><input id="readonly-inner"></div>
+  <fieldset disabled>
+    <legend><input id="legend-exception" aria-label="Legend exception"></legend>
+    <input id="disabled-fieldset">
+  </fieldset>
+  <input type="submit" id="submit-input">
+
+  <div contenteditable="true" aria-label="Free text" id="editor">Draft <span>answer</span><div contenteditable="true" id="nested-editor"> here</div></div>
+  <select aria-label="Extra skills" id="multi" multiple>
+    <option value="html" selected>HTML</option>
+    <optgroup label="Unavailable" disabled><option value="other">Other</option></optgroup>
+    <option value="sql" selected>SQL</option>
+  </select>
+  <label><input type="radio" id="first-yes" name="same-name" value="yes">Yes</label>
+  <label><input type="radio" id="first-no" name="same-name" value="no">No</label>
+  <iframe id="same-frame" src="about:blank"></iframe>
+  <iframe id="other-frame" src="https://frame.example.test/"></iframe>
+</form>
+<form id="second">
+  <label><input type="radio" id="second-yes" name="same-name" value="yes" checked>Yes</label>
+  <label><input type="radio" id="second-no" name="same-name" value="no">No</label>
+  <div id="shadow-host">
+    <input slot="field" id="slotted" aria-label="Slotted input">
+    <input id="unslotted" aria-label="Unslotted input">
+  </div>
+  <div id="closed-shadow-host"></div>
+</form>
+</body>
+</html>

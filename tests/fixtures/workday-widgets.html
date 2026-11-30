@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<body>
+<form id="application">
+  <section aria-label="Education" data-automation-id="educationSection">
+    <fieldset>
+      <legend>Education 1</legend>
+      <button type="button" id="degree" aria-label="Degree" aria-haspopup="listbox" aria-expanded="false" aria-controls="degree-menu">Select One</button>
+    </fieldset>
+    <button type="button" class="add-education">Add Another</button>
+  </section>
+  <div data-automation-id="multiSelectContainer" id="source-widget">
+    <button type="button" id="source" aria-label="How did you hear about us?" aria-haspopup="listbox" aria-controls="source-menu" aria-expanded="false">Select One</button>
+    <div id="chips"></div>
+    <div hidden id="source-menu" role="listbox" aria-multiselectable="true">
+      <input type="search" id="source-search" data-automation-id="multiSelectInput">
+      <div id="source-options"></div>
+    </div>
+  </div>
+  <div id="degree-menu" role="listbox" hidden></div>
+  <div id="unrelated" role="listbox" aria-label="Unrelated options"><div id="decoy" role="option">Referral</div></div>
+  <section data-automation-id="workExperienceSection">
+    <h2>Work Experience</h2>
+    <fieldset>
+      <legend>Work Experience 1</legend>
+      <label>From <input id="masked" type="text" placeholder="MM/YYYY" maxlength="7"></label>
+      <div role="group" aria-label="To" id="date-group">
+        <span><input id="end-month" aria-label="Month" maxlength="2" data-automation-id="dateSectionMonth-input"></span>
+        <span><input id="end-year" aria-label="Year" maxlength="4" data-automation-id="dateSectionYear-input"></span>
+      </div>
+    </fieldset>
+    <button type="button" class="add-experience">Add Another</button>
+  </section>
+  <div data-automation-id="multiSelectContainer">
+    <button type="button" id="consent" aria-label="WhatsApp opt-in" aria-haspopup="listbox" aria-controls="consent-menu">Select One</button>
+    <div hidden id="consent-menu" role="listbox"><div role="option">Yes</div></div>
+  </div>
+  <button type="submit" id="apply">Apply</button>
+  <button type="button" id="save">Save and Continue</button>
+</form>
+</body>
+</html>

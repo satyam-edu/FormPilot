@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<body>
+<form aria-label="Application">
+  <div><input id="auto" autocomplete="section-app given-name"></div>
+  <label>Family or Last Name <input id="conflict" autocomplete="given-name"></label>
+  <label>Local Family Name <input id="local" autocomplete="family-name"></label>
+  <label>Primary email address <input id="email" type="email"></label>
+  <label>Email <input id="existing" type="email" value="team@example.test"></label>
+  <label>Country <select id="country"><option value="">Select One</option><option value="IN">India</option></select></label>
+  <label>Street Address <textarea id="address"></textarea></label>
+  <label>Mobile Phone Number <input id="phone" type="tel"></label>
+  <label>Phone Extension <input id="extension" type="tel"></label>
+  <label>Degree <select id="degree"><option value="">Select One</option><option value="ba">Bachelor of Arts</option><option value="generic">Bachelor's</option></select></label>
+  <label>Major <select id="major"><option value="">Select One</option><option value="cs">Computer Sciense</option></select></label>
+  <label>Graduation Date <input id="date" type="date"></label>
+  <label>Why do you want this role? <textarea id="question"></textarea></label>
+  <label>Would you like to receive text messages? <select id="consent"><option value="">Choose One</option><option value="yes">Yes</option></select></label>
+  <label>Are you legally authorized to work in India?
+    <select id="work"><option value="">Select One</option><option value="y">Yes, I am authorized to work here</option><option value="n">No</option></select>
+  </label>
+  <label>Are you authorized to work in the United States?
+    <select id="wrong-country"><option value="">Select One</option><option value="y">Yes</option><option value="n">No</option></select>
+  </label>
+  <label>Will you require sponsorship?
+    <select id="sponsor"><option value="">Select One</option><option value="y">Yes</option><option value="n">No</option></select>
+  </label>
+  <label>Race or ethnicity <select id="eeo"><option value="">Select One</option><option value="d">Decline to self-identify</option><option value="o">Other</option></select></label>
+  <label>Years of experience <input id="years" type="number" min="0" step="1"></label>
+  <label>Resume <input id="file" type="file" accept=".docx"></label>
+</form>
+<form id="separate">
+  <label>Country Phone Code <input id="other-code" type="tel"></label>
+  <label>Address Line 2 <input id="other-address"></label>
+</form>
+</body>
+</html>

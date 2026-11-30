@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<body>
+<main>
+<form aria-label="Job application">
+  <section>
+    <h2>Legal Name</h2>
+    <label for="given">Given Name <span aria-hidden="true">*</span></label>
+    <input id="given" name="givenName" autocomplete="section-legal given-name" required>
+    <label for="middle">Middle Name</label><input id="middle">
+    <label for="family">Family or Last Name</label><input id="family">
+    <label for="local">Local Given Name</label><input id="local">
+  </section>
+  <fieldset>
+    <legend>Address</legend>
+    <label>Address Line 1 <input></label>
+    <label>Address Line 2 <input></label>
+    <label>Address Line 3 <input></label>
+  </fieldset>
+  <fieldset>
+    <legend>Phone</legend>
+    <span id="phone-code-label">Country Phone Code</span>
+    <button aria-haspopup="listbox" aria-controls="phone-codes" aria-labelledby="phone-code-label">Select One</button>
+    <div id="phone-codes" role="listbox" hidden>
+      <div role="option" data-value="IN">India (+91)</div>
+      <div role="option" data-value="US" aria-disabled="true">United States (+1)</div>
+    </div>
+    <label>Phone Number <input type="tel" pattern="[0-9]+" maxlength="14"></label>
+    <label>Phone Extension <input type="tel"></label>
+  </fieldset>
+  <section>
+    <h2>Work Experience</h2>
+    <div>
+      <header><h3>Work Experience 1</h3></header>
+      <div><span>From</span><input placeholder="MM/YYYY"></div>
+      <div>To <input placeholder="MM/YYYY"></div>
+      <label><input type="checkbox" checked> I currently work here</label>
+      <label>Role Description <textarea>12</textarea></label>
+    </div>
+    <div>
+      <header><h3>Work Experience 2</h3></header>
+      <div><span>From</span><input placeholder="MM/YYYY"></div>
+      <div><span>To</span><input placeholder="MM/YYYY"></div>
+      <label><input type="checkbox"> I currently work here</label>
+    </div>
+    <button type="button">Add Another</button>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <div><span>From</span><input type="month" min="2000-01" max="2030-12" value="2020-08"></div>
+    <label>Degree
+      <select><option value="">Select One</option><option value="BS">Bachelor's</option><option value="MS">Master's</option></select>
+    </label>
+    <div role="combobox" aria-label="Field of Study"><input aria-label="Search fields" value="Design"></div>
+  </section>
+  <section>
+    <h2>Additional Questions</h2>
+    <div>
+      <div role="combobox" aria-label="How did you hear about us?" aria-controls="sources"><input></div>
+      <div role="listbox" id="sources" aria-multiselectable="true">
+        <div role="option" data-value="referral" aria-selected="true">Referral</div>
+        <div role="option" data-value="event">Hiring event</div>
+      </div>
+    </div>
+    <fieldset>
+      <legend>Are you authorized to work here?</legend>
+      <label><input type="radio" name="authorization" value="yes" required> Yes</label>
+      <label><input type="radio" name="authorization" value="no" checked> No</label>
+    </fieldset>
+    <span id="sponsor-label">Will you require sponsorship?</span>
+    <div role="radiogroup" aria-labelledby="sponsor-label" aria-required="true">
+      <div role="radio" data-value="yes" aria-checked="false">Yes</div>
+      <div role="radio" data-value="no" aria-checked="true">No</div>
+    </div>
+    <div role="checkbox" aria-label="WhatsApp opt-in" aria-checked="false"></div>
+    <label>Resume <input type="file" accept=".pdf,.docx"></label>
+  </section>
+  <button type="submit">Apply</button>
+</form>
+</main>
+</body>
+</html>
